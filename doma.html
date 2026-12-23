@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Каркасные дома под ключ — Промэксвуд, Бобруйск</title>
+<meta name="description" content="Строительство каркасных домов под ключ: фундамент, каркас, утепление, кровля, окна, отделка. Комплектация под участок и бюджет. Бобруйск, Могилёвская область.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+ --linen:#F6F1E7;--paper:#FFFFFF;--ink:#1D231F;--ink2:#5C655E;
+ --pine:#234E42;--pine2:#2E6455;--straw:#E5C57F;--moss:#E7EDE6;--line:#DED7C8;
+ --r:16px;--f:'Manrope',system-ui,Arial,sans-serif;--d:'Oswald','Manrope',sans-serif;
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--linen);color:var(--ink);font:400 17px/1.62 var(--f);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;font-family:var(--d);font-weight:600;line-height:1.02;letter-spacing:.005em;text-transform:uppercase;overflow-wrap:anywhere}
+p{margin:0}
+.w{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:10px 14px;border-radius:10px}
+
+/* шапка */
+.hd{position:sticky;top:0;z-index:40;background:rgba(246,241,231,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd__in{display:flex;align-items:center;gap:16px;min-height:70px;padding:10px 0}
+.lg{display:flex;align-items:center;gap:11px;flex:0 1 auto;min-width:0}
+.lg__m{width:42px;height:42px;border-radius:12px;background:var(--pine);color:var(--straw);display:grid;place-items:center;font:600 21px/1 var(--d);flex:none}
+.lg__t{min-width:0}
+.lg__t b{display:block;font:600 20px/1 var(--d);text-transform:uppercase;letter-spacing:.03em;white-space:normal}
+.lg__t span{display:block;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink2);margin-top:4px;white-space:normal}
+.hd__tel{margin-left:auto;font-weight:700;font-size:16.5px;white-space:nowrap;border-bottom:2px solid var(--straw);padding-bottom:2px}
+.hd__btn{display:none;margin-left:auto;width:46px;height:46px;border:1px solid var(--line);background:var(--paper);border-radius:12px;align-items:center;justify-content:center;cursor:pointer;flex:none}
+.hd__btn i,.hd__btn i::before,.hd__btn i::after{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;position:relative}
+.hd__btn i::before,.hd__btn i::after{content:'';position:absolute;left:0}
+.hd__btn i::before{top:-6px}.hd__btn i::after{top:6px}
+.strip{border-top:1px solid var(--line);background:var(--paper)}
+.strip__in{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:7px 0}
+.strip__in::-webkit-scrollbar{display:none}
+.strip__in a{white-space:nowrap;font-size:13px;padding:7px 11px;border-radius:9px;color:var(--ink2)}
+.strip__in a:hover{background:var(--linen);color:var(--ink)}
+.strip__in a[aria-current]{background:var(--pine);color:#F3EFE3}
+
+/* мобильное меню */
+.dr{position:fixed;inset:0;z-index:60;background:var(--linen);display:none;flex-direction:column;padding:18px;overflow:auto}
+.dr[data-open]{display:flex}
+.dr__top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.dr__x{width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:var(--paper);font-size:22px;line-height:1;cursor:pointer}
+.dr a{display:block;padding:13px 4px;border-bottom:1px solid var(--line);font-size:17px}
+.dr a[aria-current]{color:var(--pine);font-weight:700}
+.dr__c{margin-top:auto;display:grid;gap:9px;padding-top:16px}
+
+/* кнопки */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:100px;font:700 15.5px/1 var(--f);border:1px solid transparent;cursor:pointer;transition:.18s}
+.btn--p{background:var(--pine);color:#F7F3E7}
+.btn--p:hover{background:var(--pine2)}
+.btn--s{background:var(--straw);color:#20261F}
+.btn--s:hover{background:#EFD59B}
+.btn--g{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn--g:hover{background:rgba(255,255,255,.16)}
+.btn--line{background:var(--paper);color:var(--ink);border-color:var(--line)}
+.btn--line:hover{border-color:var(--ink)}
+.btn--sm{min-height:44px;padding:0 18px;font-size:14.5px}
+
+/* герой */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#16211C}
+.hero__ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero__veil{position:absolute;inset:0;z-index:-1;background:
+ radial-gradient(120% 90% at 50% 42%,rgba(16,26,21,.32),rgba(16,26,21,.68) 62%,rgba(16,26,21,.90)),
+ linear-gradient(180deg,rgba(16,26,21,.66),rgba(16,26,21,.44) 42%,rgba(16,26,21,.90))}
+.hero__in{padding:clamp(62px,9vw,116px) 0 clamp(54px,7vw,94px);text-align:center;color:#fff}
+.kick{display:inline-flex;align-items:center;gap:9px;background:rgba(229,197,127,.94);color:#20261F;font:700 11.5px/1 var(--f);letter-spacing:.15em;text-transform:uppercase;padding:9px 15px;border-radius:100px}
+.hero h1{font-size:clamp(32px,5.4vw,64px);margin:20px auto 0;max-width:22ch;color:#fff;text-shadow:0 2px 26px rgba(8,14,11,.35)}
+.hero h1 mark{background:var(--straw);color:#20261F;padding:0 .14em;border-radius:4px;box-decoration-break:clone}
+.hero__lead{margin:18px auto 0;max-width:62ch;font-size:clamp(15px,1.5vw,18.5px);color:#EFEDE2}
+.hero__cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.hero__note{margin-top:16px;font-size:13px;letter-spacing:.02em;color:#D9D6C6}
+.hero__note b{color:#fff}
+.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.chips span{border:1px solid rgba(255,255,255,.34);background:rgba(20,32,26,.34);color:#F2EFE4;font-size:12.5px;padding:7px 12px;border-radius:100px}
+
+/* секции */
+.sec{padding:clamp(46px,6vw,84px) 0}
+.sec--tint{background:var(--moss)}
+.sec--pine{background:var(--pine);color:#F2EFE4}
+.sec--pine h2,.sec--pine h3{color:#fff}
+.sec--pine p{color:#D7DCD0}
+.hd2{display:grid;gap:12px;max-width:min(820px,100%)}
+.hd2>*{min-width:0}
+.hd2 p{color:var(--ink2);max-width:56em}
+.sec--pine .hd2 p{color:#CFD6C9}
+.k2{display:inline-flex;align-items:center;gap:10px;font:700 11.5px/1 var(--f);letter-spacing:.15em;text-transform:uppercase;color:var(--pine)}
+.k2::before{content:"";width:22px;height:3px;background:var(--straw);border-radius:2px}
+.sec--pine .k2{color:var(--straw)}
+h2.h{font-size:clamp(27px,3.6vw,46px)}
+h1.h{font-size:clamp(30px,4.6vw,54px)}
+.lead{font-size:clamp(15.5px,1.5vw,18.5px);color:var(--ink2);max-width:60ch}
+.sec--pine .lead{color:#D3D9CD}
+
+/* ячейки услуг */
+.cells{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(10px,1.4vw,16px);margin-top:28px}
+.cell{position:relative;grid-column:span 4;background:var(--paper);border-radius:var(--r);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
+.cell--wide{grid-column:span 8}
+.cell--half{grid-column:span 6}
+.cell--pine{background:var(--pine);border-color:var(--pine);color:#F2EFE4}
+.cell--straw{background:var(--straw);border-color:var(--straw);color:#20261F}
+.cell--moss{background:var(--moss);border-color:#D3DED2}
+.cell__ph{aspect-ratio:16/10;object-fit:cover;width:100%}
+.cell__b{padding:clamp(16px,2vw,24px);display:grid;gap:8px;align-content:start;flex:1}
+.cell__b h3{font-size:clamp(19px,1.9vw,26px)}
+.cell--pine .cell__b h3,.cell--pine .cell__b p{color:#F1EEE3}
+.cell__b p{font-size:15px;color:var(--ink2)}
+.cell--pine .cell__b p{color:#CBD3C6}
+.cell--straw .cell__b p{color:#3B3A2C}
+.cell__l{margin-top:auto;font:700 12px/1 var(--f);letter-spacing:.12em;text-transform:uppercase;color:var(--pine)}
+.cell--pine .cell__l{color:var(--straw)}
+.cell--straw .cell__l{color:#4A4A28}
+
+/* разрез стены */
+.wall{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(16px,2.4vw,32px);margin-top:28px;align-items:start}
+.wall__stack{display:grid;gap:6px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.layer{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:0;background:var(--linen);border-radius:11px;padding:12px 14px;cursor:pointer;font:600 14.5px/1.3 var(--f);color:var(--ink);transition:.16s;min-height:54px}
+.layer:hover{background:#EFE9DC}
+.layer.is-on{background:var(--pine);color:#F3EFE3;box-shadow:0 6px 18px rgba(35,78,66,.22)}
+.layer__n{width:26px;height:26px;border-radius:8px;background:var(--straw);color:#20261F;display:grid;place-items:center;font:700 12.5px/1 var(--f);flex:none}
+.layer__t{flex:1;min-width:0}
+.layer__w{font:700 11px/1 var(--f);letter-spacing:.1em;color:var(--ink2);text-transform:uppercase}
+.layer.is-on .layer__w{color:#BFCDBF}
+.wall__panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:clamp(18px,2.2vw,28px);display:grid;gap:10px;min-height:280px;align-content:start}
+.wall__panel h3{font-size:clamp(20px,2vw,27px)}
+.wall__panel p{color:var(--ink2);font-size:15.5px}
+.wall__tag{font:700 11px/1 var(--f);letter-spacing:.14em;text-transform:uppercase;color:var(--pine)}
+
+/* шаги */
+.steps{display:grid;gap:10px;margin-top:26px;counter-reset:s}
+.step{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(14px,1.8vw,20px)}
+.step__n{width:38px;height:38px;border-radius:11px;background:var(--straw);color:#20261F;display:grid;place-items:center;font:600 17px/1 var(--d)}
+.step h3{font-size:17px;text-transform:none;font-family:var(--f);font-weight:700;letter-spacing:0}
+.step p{font-size:15px;color:var(--ink2);margin-top:4px}
+
+/* цифры */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.6vw,18px);margin-top:26px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px}
+.sec--pine .stat{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.18)}
+.stat b{display:block;font:600 clamp(26px,3vw,40px)/1 var(--d);color:var(--pine)}
+.sec--pine .stat b{color:var(--straw)}
+.stat span{display:block;margin-top:6px;font-size:13.5px;color:var(--ink2)}
+.sec--pine .stat span{color:#C9D1C4}
+
+/* фото-текст */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,2.6vw,36px);align-items:center;margin-top:26px}
+.split--rev .split__ph{order:2}
+.split__ph img{width:100%;border-radius:var(--r);aspect-ratio:4/3;object-fit:cover}
+.split__tx{display:grid;gap:12px;align-content:start}
+.split__tx p{color:var(--ink2)}
+
+/* списки, карточки */
+.chk{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:9px}
+.chk li{position:relative;padding-left:30px;font-size:15.5px;color:var(--ink2)}
+.chk li::before{content:"";position:absolute;left:0;top:6px;width:18px;height:18px;border-radius:6px;background:var(--straw)}
+.chk li::after{content:"";position:absolute;left:5px;top:11px;width:8px;height:4px;border-left:2px solid #20261F;border-bottom:2px solid #20261F;transform:rotate(-45deg)}
+.sec--pine .chk li{color:#D3D9CD}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,18px);margin-top:26px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2vw,24px);display:grid;gap:8px;align-content:start}
+.card h3{font-size:18px;text-transform:none;font-family:var(--f);font-weight:700;letter-spacing:0}
+.card p{font-size:14.5px;color:var(--ink2)}
+.card b{font:600 26px/1 var(--d);color:var(--pine)}
+
+/* таблица сметы */
+.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:14px;margin-top:24px;border:1px solid var(--line);background:var(--paper)}
+.tbl{width:100%;min-width:520px;border-collapse:collapse;background:var(--paper);font-size:15px}
+.tbl td,.tbl th{overflow-wrap:break-word}
+.tbl th,.tbl td{padding:13px 15px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{background:var(--moss);font:700 12px/1.2 var(--f);letter-spacing:.1em;text-transform:uppercase;color:var(--pine)}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td:first-child{font-weight:700;white-space:nowrap}
+
+/* конфигуратор */
+.cfg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(14px,2vw,24px);margin-top:26px;align-items:start}
+.cfg__box{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:clamp(16px,2vw,24px);display:grid;gap:14px}
+.cfg__row{display:grid;gap:6px}
+.cfg__row label{font:700 12px/1.2 var(--f);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+.cfg__types{display:flex;gap:8px;flex-wrap:wrap}
+.cfg__types button{flex:1 1 auto;min-height:46px;padding:0 14px;border-radius:11px;border:1px solid var(--line);background:var(--linen);font:700 14px/1 var(--f);cursor:pointer;color:var(--ink)}
+.cfg__types button.is-on{background:var(--pine);border-color:var(--pine);color:#F3EFE3}
+input[type=range]{width:100%;accent-color:#234E42}
+.cfg__opts{display:grid;gap:8px}
+.cfg__opt{display:flex;align-items:center;gap:10px;background:var(--linen);border:1px solid var(--line);border-radius:11px;padding:11px 13px;font-size:15px;cursor:pointer}
+.cfg__opt input{width:19px;height:19px;accent-color:#234E42;flex:none}
+.cfg__out{background:var(--pine);color:#F2EFE4;border-radius:var(--r);padding:clamp(18px,2.2vw,26px);display:grid;gap:12px;align-content:start;position:sticky;top:96px}
+.cfg__out h3{color:#fff;font-size:clamp(19px,2vw,24px)}
+.cfg__out p{color:#D3D9CD;font-size:14.5px}
+.cfg__num{display:flex;gap:18px;flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.2)}
+.cfg__num div b{display:block;font:600 30px/1 var(--d);color:var(--straw)}
+.cfg__num div span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#BFC9BB}
+.cfg__list{list-style:none;padding:0;margin:0;display:grid;gap:7px;font-size:14.5px;color:#DCE2D5}
+.cfg__list li{padding-left:20px;position:relative}
+.cfg__list li::before{content:"";position:absolute;left:0;top:8px;width:9px;height:9px;border-radius:3px;background:var(--straw)}
+.cfg__out .btn{width:100%}
+
+/* FAQ */
+.qa{display:grid;gap:9px;margin-top:24px}
+.qa details{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:15px 18px}
+.qa summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";font:600 20px/1 var(--d);color:var(--pine);flex:none}
+.qa details[open] summary::after{content:"–"}
+.qa p{margin-top:10px;color:var(--ink2);font-size:15.5px}
+
+/* CTA */
+.cta{background:var(--pine);color:#F2EFE4;border-radius:20px;padding:clamp(22px,3.4vw,44px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(16px,2.6vw,32px);align-items:center}
+.cta h2{color:#fff;font-size:clamp(24px,3vw,38px)}
+.cta p{color:#D3D9CD;margin-top:10px}
+.cta__b{display:grid;gap:10px}
+.cta__b .btn{width:100%}
+.cta__b small{color:#BFC9BB;font-size:12.5px;text-align:center}
+
+/* подвал */
+.ft{background:#17211D;color:#C9D1C4;padding:clamp(34px,4.6vw,58px) 0 26px;font-size:14.5px}
+.ft__in{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:clamp(16px,2.6vw,34px)}
+.ft b{display:block;color:#fff;font:600 17px/1.2 var(--d);text-transform:uppercase;letter-spacing:.04em;margin-bottom:9px}
+.ft a{display:block;padding:3px 0;color:#D8DED2}
+.ft a:hover{color:var(--straw)}
+.ft p{color:#A9B3A4}
+.ft__b{margin-top:26px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14);display:flex;gap:10px 24px;flex-wrap:wrap;font-size:12.5px;color:#8E9A8B}
+
+/* мобильная полоса */
+.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(246,241,231,.98);border-top:1px solid var(--line);padding:8px;gap:8px}
+.mbar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;font:700 14px/1 var(--f)}
+.mbar a.p{background:var(--pine);color:#F3EFE3}
+.mbar a.s{background:var(--straw);color:#20261F}
+.mbar a.t{background:var(--paper);border:1px solid var(--line)}
+
+/* адаптив */
+@media(max-width:1000px){
+ .wall{grid-template-columns:1fr}
+ .cfg{grid-template-columns:1fr}
+ .cfg__out{position:static}
+ .split{grid-template-columns:1fr}
+ .split--rev .split__ph{order:0}
+ .cards{grid-template-columns:1fr 1fr}
+ .stats{grid-template-columns:1fr 1fr}
+ .cell--wide{grid-column:span 12}
+ .cell{grid-column:span 6}
+ .cell--half{grid-column:span 12}
+ .cta{grid-template-columns:1fr}
+}
+@media(max-width:820px){
+ .hd__tel{display:none}
+ .hd__btn{display:flex}
+ .mbar{display:flex}
+ body{padding-bottom:74px}
+}
+@media(max-width:400px){
+ .lg__m{width:36px;height:36px;font-size:18px}
+ .lg__t b{font-size:16px}
+ .lg__t span{font-size:9px;letter-spacing:.1em}
+ .hd__in{gap:10px}
+}
+@media(max-width:640px){
+ .cells{grid-template-columns:1fr}
+ .cell,.cell--wide,.cell--half{grid-column:span 1}
+ .cards,.stats{grid-template-columns:1fr}
+ .ft__in{grid-template-columns:1fr}
+ .hero__in{padding-top:52px}
+ .lg__t b{font-size:18px}
+ .lg__t span{font-size:9.5px}
+ .layer{padding:11px 12px;font-size:13.5px}
+ .step{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<link rel="stylesheet" href="assets/css/site.v1.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="hd"><div class="w hd__in">
+  <a class="lg" href="index.html"><span class="lg__m">П</span><span class="lg__t"><b>Промэксвуд</b><span>каркасные дома · беседки · террасы</span></span></a>
+  <a class="hd__tel" href="tel:+375333848428">+375 (33) 384-84-28</a>
+  <button class="hd__btn" type="button" aria-label="Меню" aria-expanded="false" data-open-drawer><i></i></button>
+</div>
+<div class="strip"><div class="w strip__in"><a href="index.html">Главная</a><a href="doma.html" aria-current="page">Каркасные дома</a><a href="besedki.html">Беседки</a><a href="terrassy.html">Террасы</a><a href="proizvodstvo.html">Производство</a><a href="etapy.html">Как строим</a><a href="smeta.html">Смета</a><a href="konfigurator.html">Комплектация</a><a href="o-kompanii.html">О компании</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a><a href="politika.html">Политика</a></div></div>
+</header>
+<div class="dr" data-drawer role="dialog" aria-modal="true" aria-label="Меню">
+  <div class="dr__top"><span class="lg__t"><b>Промэксвуд</b><span>каркасные дома · беседки · террасы</span></span>
+    <button class="dr__x" type="button" aria-label="Закрыть меню" data-close-drawer>×</button></div>
+  <a href="index.html">Главная</a><a href="doma.html" aria-current="page">Каркасные дома</a><a href="besedki.html">Беседки</a><a href="terrassy.html">Террасы</a><a href="proizvodstvo.html">Производство</a><a href="etapy.html">Как строим</a><a href="smeta.html">Смета</a><a href="konfigurator.html">Комплектация</a><a href="o-kompanii.html">О компании</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a><a href="politika.html">Политика</a>
+  <div class="dr__c">
+    <a class="btn btn--p" href="tel:+375333848428">Позвонить +375 (33) 384-84-28</a>
+    <a class="btn btn--line" href="viber://chat?number=%2B375296688428">Написать в Viber</a>
+  </div>
+</div>
+<main id="main"><section class="sec"><div class="w">
+  <div class="hd2"><span class="k2">Каркасные дома</span><h1 class="h">Дома под ключ: от фундамента до отделки</h1>
+  <p class="lead">Строим каркасные дома из деталей своего производства. Комплектацию собираем под площадь, участок и бюджет: можно взять только тёплый контур, а можно вести объект до чистовой отделки.</p></div>
+</div></section>
+<section class="sec"><div class="w">
+  <div class="split">
+    <div class="split__ph"><img src="assets/img/karkas.jpg" alt="Каркас дома: стойки и обрешётка" class="" loading="lazy" decoding="async"></div>
+    <div class="split__tx">
+      <span class="k2">Комплектация</span>
+      <h2 class="h">Что входит в дом</h2>
+      <p>Ниже — разделы, из которых складывается комплектация. Набор обсуждаем на замере и фиксируем в смете: лишнего в неё не пишем.</p>
+      <ul class="chk"><li>фундамент под грунт и вес дома</li><li>каркас, перекрытия и утепление</li><li>кровля, окна, наружная и внутренняя отделка</li></ul>
+    </div>
+  </div>
+</div></section>
+<section class="sec sec--tint"><div class="w">
+  <div class="hd2"><span class="k2">Разделы сметы</span><h2 class="h">Из чего складывается дом</h2>
+  <p class="lead">Каждый раздел можно взять целиком или обсудить поэтапно. Стоимость считаем после замера, по вашей комплектации.</p></div>
+  <div class="cards"><div class="card"><h3>Фундамент</h3><p>Считаем по грунту и весу дома. В смете отдельная строка, без «сюрпризов по ходу».</p></div><div class="card"><h3>Каркас и перекрытия</h3><p>Строганая доска с шагом под утеплитель, сборка по проекту.</p></div><div class="card"><h3>Кровля</h3><p>Стропильная система, утепление, покрытие и водосток — по выбранному материалу.</p></div><div class="card"><h3>Окна и двери</h3><p>Подбираем под планировку и бюджет, ставим в комплексе с контуром.</p></div><div class="card"><h3>Отделка</h3><p>Наружная и внутренняя — от обшивки до чистовой. Можно поэтапно.</p></div><div class="card"><h3>Инженерия</h3><p>Электрика и вода обсуждаются отдельным разделом сметы.</p></div></div>
+</div></section>
+<section class="sec"><div class="w">
+  <div class="hd2"><span class="k2">Разрез стены</span>
+    <h2 class="h">Из чего состоит каркасная стена</h2>
+    <p class="lead">Пять слоёв, каждый со своей задачей. Нажмите на слой, чтобы прочитать, зачем он нужен и что будет, если его пропустить.</p></div>
+  <div class="wall" data-wall>
+    <div class="wall__stack"><button class="layer is-on" type="button" data-layer data-tag="Слой 1 из 5" data-title="Наружная обшивка" data-text="Планкен, имитация бруса или плитная обшивка по обрешётке. Между обшивкой и мембраной остаётся вентиляционный зазор: фасад просыхает, а не копит влагу." aria-pressed="true"><span class="layer__n">1</span><span class="layer__t">Наружная обшивка</span><span class="layer__w">Фасад</span></button><button class="layer" type="button" data-layer data-tag="Слой 2 из 5" data-title="Ветрозащита" data-text="Ветро-влагозащитная мембрана закрывает утеплитель от продувания и косого дождя и при этом выпускает пар наружу." aria-pressed="false"><span class="layer__n">2</span><span class="layer__t">Ветрозащита</span><span class="layer__w">Мембрана</span></button><button class="layer" type="button" data-layer data-tag="Слой 3 из 5" data-title="Каркас и утеплитель" data-text="Стойки и перекрытия из строганой доски с шагом под утеплитель. Минеральная вата в стенах, перекрытии и кровле — без пустот и мостиков холода." aria-pressed="false"><span class="layer__n">3</span><span class="layer__t">Каркас и утеплитель</span><span class="layer__w">Несущая часть</span></button><button class="layer" type="button" data-layer data-tag="Слой 4 из 5" data-title="Пароизоляция" data-text="Пароизоляция ставится изнутри и проклеивается по стыкам: тёплый влажный воздух из дома не попадает в утеплитель." aria-pressed="false"><span class="layer__n">4</span><span class="layer__t">Пароизоляция</span><span class="layer__w">Изнутри</span></button><button class="layer" type="button" data-layer data-tag="Слой 5 из 5" data-title="Внутренняя обшивка" data-text="Плитная обшивка, дальше — чистовая отделка на ваш выбор: вагонка, штукатурка, плитка. Раздел считаем в комплектации." aria-pressed="false"><span class="layer__n">5</span><span class="layer__t">Внутренняя обшивка</span><span class="layer__w">Отделка</span></button></div>
+    <div class="wall__panel">
+      <span class="wall__tag" data-wall-tag>Слой 1 из 5</span>
+      <h3 data-wall-title>Наружная обшивка</h3>
+      <p data-wall-text>Планкен, имитация бруса или плитная обшивка по обрешётке. Между обшивкой и мембраной остаётся вентиляционный зазор: фасад просыхает, а не копит влагу.</p>
+      <p style="font-size:13.5px;color:#5C655E">Комплектацию стены собираем под дом и условия участка. Спорить о «самом тёплом пироге» не будем — покажем, что входит в смету, и объясним каждый слой.</p>
+    </div>
+  </div>
+</div></section>
+<section class="sec sec--tint"><div class="w">
+  <div class="hd2"><span class="k2">Этапы</span><h2 class="h">Как строим дом</h2></div>
+  <div class="steps"><div class="step"><span class="step__n">1</span><div><h3>Заявка и разговор</h3><p>Спрашиваем, что строим, где участок и к какому сезону нужен объект. Сразу говорим, за что берёмся.</p></div></div><div class="step"><span class="step__n">2</span><div><h3>Замер и проект</h3><p>Смотрим участок, грунт и подъезд. Готовим планировку и комплектацию: что входит в стены, кровлю, окна и отделку.</p></div></div><div class="step"><span class="step__n">3</span><div><h3>Производство</h3><p>Детали режем и готовим на своём производстве, привозим на объект комплектом, а не по частям.</p></div></div><div class="step"><span class="step__n">4</span><div><h3>Монтаж</h3><p>Собираем каркас, утепляем, закрываем контур, ставим кровлю и окна. Ведём объект до сдачи.</p></div></div><div class="step"><span class="step__n">5</span><div><h3>Сдача и гарантия</h3><p>Показываем, что получилось, передаём объект и даём гарантию 1 год. Дальше — сервис и ремонт по обращениям.</p></div></div></div>
+</div></section>
+<section class="sec"><div class="w"><div class="cta">
+  <div><h2>Расскажите про участок и задачу</h2>
+  <p>Позвоните: уточним, что нужно построить, из чего считаем комплектацию и выезжаем ли на ваш участок. Замер и разговор по проекту ни к чему не обязывают.</p></div>
+  <div class="cta__b">
+    <a class="btn btn--s" href="tel:+375333848428">+375 (33) 384-84-28</a>
+    <a class="btn btn--g" href="viber://chat?number=%2B375296688428">Написать в Viber</a>
+    <small>+375 (29) 668-84-28 · Бобруйск, Могилёвская область</small>
+  </div>
+</div></div></section></main>
+<footer class="ft"><div class="w">
+  <div class="ft__in">
+    <div><b>ООО «Промэксвуд»</b>
+      <p>Каркасные дома, беседки и террасы. Производство и строительство, продукция деревообработки. Бобруйск, Могилёвская область.</p></div>
+    <div><b>Разделы</b><a href="index.html">Главная</a><a href="doma.html">Каркасные дома</a><a href="besedki.html">Беседки</a><a href="terrassy.html">Террасы</a><a href="proizvodstvo.html">Производство</a><a href="etapy.html">Как строим</a><a href="smeta.html">Смета</a><a href="konfigurator.html">Комплектация</a><a href="o-kompanii.html">О компании</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a><a href="politika.html">Политика</a></div>
+    <div><b>Связь</b>
+      <a href="tel:+375333848428">+375 (33) 384-84-28</a>
+      <a href="tel:+375296688428">+375 (29) 668-84-28</a>
+      <a href="viber://chat?number=%2B375296688428">Viber</a>
+      <a href="https://t.me/+375296688428">Telegram</a>
+      <p style="margin-top:8px">Бобруйск, Могилёвская область</p></div>
+  </div>
+  <div class="ft__b"><span>ООО «Промэксвуд»</span><span>Бобруйск, Могилёвская область</span><span>Информация на сайте не является публичной офертой.</span></div>
+</div></footer>
+<div class="mbar">
+  <a class="p" href="tel:+375333848428">Позвонить</a>
+  <a class="s" href="viber://chat?number=%2B375296688428">Viber</a>
+  <a class="t" href="https://t.me/+375296688428">Telegram</a>
+</div>
+<script src="assets/js/main.v1.js" defer></script>
+</body>
+</html>
